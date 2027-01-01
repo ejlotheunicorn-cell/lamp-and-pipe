@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>The Lamp and Pipe</title>
-<meta name="claude:search" content="A phone launcher that looks like a hand-tinted 1940s photograph of a pipe-smoke speakeasy: a stone hearth with a trophy smallmouth bass above it and a King James Psalm on the beam that changes every hour, leather chairs, a round window with a lamp post in the snow. Tap the vault, chess board, bookcase, gramophone, map, keys, manuscript, telephone or other objects and each opens a compartment of app shortcuts, which can be changed. Also called an interactive home screen or app launcher room.">
+<meta name="claude:search" content="A phone launcher that looks like a hand-tinted 1940s photograph of a pipe-smoke speakeasy: a stone hearth with a trophy smallmouth bass above it and a King James Psalm on the beam that changes every hour, leather chairs, oak-panelled walls and a round window onto a lamplit village. Tap the vault, chess board, bookcase, gramophone, map, keys, manuscript, telephone or other objects and each opens a compartment of app shortcuts, which can be changed. Also called an interactive home screen or app launcher room.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -18,14 +18,14 @@ html,body{height:100%}
 body{margin:0;background:#121211;color:#f1eee6;color-scheme:dark;font:500 16px/1.4 'Alegreya Sans',system-ui,sans-serif;overflow:hidden;user-select:none;-webkit-user-select:none}
 #stage{position:fixed;inset:0;touch-action:manipulation}
 #stage{overflow:hidden;background:#0c0a08}#view,#shots{position:absolute;transform-origin:0 0;will-change:transform}#shots{pointer-events:none}#view>*,.shot,.shot>*{position:absolute;display:block}#home,.shot,.shot>*,#view>svg{inset:0;width:100%;height:100%}
-#sky{left:30%;top:15%;width:38%;height:16%}#sky[hidden],#fire[hidden]{display:none}#snow{left:37.2%;top:18.6%;width:25.6%;height:11.8%;border-radius:50%;opacity:.75}
+#sky{left:30%;top:15%;width:38%;height:16%}#sky[hidden],#fire[hidden]{display:none}
 #fire{left:38.3%;top:60.6%;width:23.4%;height:9.1%;mix-blend-mode:screen;-webkit-mask:radial-gradient(ellipse 50% 78% at 50% 78%,#000 72%,transparent 100%);mask:radial-gradient(ellipse 50% 78% at 50% 78%,#000 72%,transparent 100%)}
 #glow{left:12%;top:54%;width:76%;height:25%;mix-blend-mode:soft-light;background:radial-gradient(ellipse at 50% 55%,#ffdcae,#ffc98a66 38%,transparent 70%)}
 #air{left:69%;top:65.5%;width:13%;height:10.2%;mix-blend-mode:screen}
 .shot{opacity:0;transform:scale(.9);transform-origin:50% 30%;transition:opacity .5s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.shot.on{opacity:1;transform:none}.shot .door{opacity:0;transition:opacity .16s linear}.shot .door.on{opacity:1}
 .wide #view,.wide #shots{box-shadow:0 0 120px 20px #000}
 #wait{position:fixed;inset:0;display:grid;place-content:center;text-align:center;font:34px/1.05 'IM Fell English',Georgia,serif;transition:opacity .6s}
-#wait::before{content:"";position:absolute;inset:22px;border:1px solid #f1eee6;outline:4px double #f1eee6;outline-offset:-14px;opacity:.6}#film,#film::after{position:fixed;inset:0;pointer-events:none}#film{background:radial-gradient(ellipse 78% 68% at 50% 52%,transparent 55%,#000000b8 118%)}#film::after{content:"";inset:-140px;background:var(--grain);opacity:.17;transform:translate(var(--gx,0),var(--gy,0))}
+#wait::before{content:"";position:absolute;inset:22px;border:1px solid #f1eee6;outline:4px double #f1eee6;outline-offset:-14px;opacity:.6}#film,#film::after{position:fixed;inset:0;pointer-events:none}#film{background:radial-gradient(ellipse 78% 68% at 50% 52%,transparent 55%,#000000b8 118%)}#film::after{content:"";inset:-140px;background:var(--grain);opacity:.09;transform:translate(var(--gx,0),var(--gy,0))}
 .apps i,.pic{filter:grayscale(.5) contrast(1.06)}
 #wait.off{opacity:0;pointer-events:none}
 #tags button{position:absolute;left:0;top:0;min-width:44px;min-height:44px;padding:0;border:0;background:none;color:#121211;font:600 13px/1 'Alegreya Sans',system-ui,sans-serif;opacity:0;transition:opacity .5s;pointer-events:none}
@@ -59,7 +59,7 @@ h2{margin:24px 0 6px;font:400 23px/1.1 'IM Fell English',Georgia,serif}.low{marg
 .verse text{font-family:'IM Fell English',Georgia,serif;text-anchor:middle}.verse .cut{fill:#0b0502;opacity:.8}.verse .gilt{fill:#d9b877}.shot>.flame{inset:auto;mix-blend-mode:screen;-webkit-mask:radial-gradient(ellipse 50% 78% at 50% 78%,#000 72%,transparent 100%);mask:radial-gradient(ellipse 50% 78% at 50% 78%,#000 72%,transparent 100%)}
 blockquote{margin:2px 0 10px;font:400 27px/1.22 'IM Fell English',Georgia,serif;text-wrap:pretty}#edit[hidden]{display:none}
 </style></head><body>
-<div id="stage"><div id="view"><img id="home" src="room/home.webp" alt="A 1940s pipe-smoke speakeasy: a stone fireplace with a mounted smallmouth bass above it, leather chairs, a bookcase, a safe and a chess board"><img id="sky" hidden alt=""><canvas id="snow" width="240" height="240"></canvas><div id="glow"></div><canvas id="fire" width="260" height="260"></canvas><canvas id="air" width="200" height="340"></canvas></div><div id="shots"></div></div><div id="film"></div><div id="tags"></div>
+<div id="stage"><div id="view"><img id="home" src="room/home.webp" alt="An oak-panelled 1940s Oxford pub: a stone fireplace with a mounted smallmouth bass above it, leather chairs, a bookcase, a safe and a chess board"><img id="sky" hidden alt=""><div id="glow"></div><canvas id="fire" width="260" height="260"></canvas><canvas id="air" width="200" height="340"></canvas></div><div id="shots"></div></div><div id="film"></div><div id="tags"></div>
 <div id="wait">Lighting the lamps</div>
 <section id="panel" role="dialog" tabindex="-1" style="outline:0" aria-labelledby="ttl"><header><h1 id="ttl"></h1><button class="b" id="edit">Change</button><button class="b" id="shut">Close</button></header><div id="body"></div></section>
 <script>
@@ -104,7 +104,7 @@ const info=id=>APPS[id]??saved.own?.[id];
 const chosen=k=>(saved.on?.[k]??SPOTS[k].start).filter(info);
 const setOn=(k,l)=>{(saved.on??={})[k]=l;keep()};
 
-/* ---------- The room: pictures rendered from a 3D model, with a live fire, smoke, snow and clock on top ---------- */
+/* ---------- The room: pictures rendered from a 3D model, with a live fire, smoke and clock on top ---------- */
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches,$=id=>document.getElementById(id);
 const AR=.46137,TX=1.96/7.6,TY=TX/AR,view=$('view'),stage=$('stage'),shots=$('shots');
 /* centre x, centre y, width, height of each object, as shares of the home picture */
@@ -162,16 +162,12 @@ float core=smoothstep(.45,1.,f);vec3 c=mix(vec3(.50,.20,.07),vec3(.96,.66,.36),s
 /* sparks */
 for(int i=0;i<5;i++){float k=float(i),q=fract(t*(.16+.03*k)+k*.37);vec2 s=vec2(-.2+.1*k+.07*sin(t*1.3+k*4.)*q,.25+q*.7);c+=vec3(1.,.7,.4)*smoothstep(.011,.0,length(u-s))*(1.-q)*.8;}
 gl_FragColor=vec4(c,1.);}`));gl.linkProgram(p);gl.useProgram(p);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.bindAttribLocation(p,0,'a');gl.vertexAttribPointer(gl.getAttribLocation(p,'a'),2,gl.FLOAT,false,0,0);uT=gl.getUniformLocation(p,'t')}catch(e){console.warn(e);gl=null;fireC.hidden=true}
-/* ---- pipe smoke and falling snow ---- */
-const air=$('air').getContext('2d'),snow=$('snow').getContext('2d');
+/* ---- pipe smoke ---- */
+const air=$('air').getContext('2d');
 const puffT=(()=>{const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d'),g=x.createRadialGradient(32,32,1,32,32,31);g.addColorStop(0,'rgba(226,218,204,.34)');g.addColorStop(.5,'rgba(226,218,204,.13)');g.addColorStop(1,'rgba(226,218,204,0)');x.fillStyle=g;x.fillRect(0,0,64,64);return c})();
-const FL=Array.from({length:46},()=>({x:Math.random(),y:Math.random(),s:.7+Math.random()*1.9,v:.03+Math.random()*.05,p:Math.random()*6}));
 function draw(t){if(gl){gl.uniform1f(uT,t+20);gl.drawArrays(gl.TRIANGLES,0,3);if(flame&&open==='hearth')flame.getContext('2d').drawImage(fireC,0,0)}
  const g=Math.sin(t*7.1)*.4+Math.sin(t*11.7+1)*.35+Math.sin(t*3.3)*.25;$('glow').style.opacity=(.34+g*.15).toFixed(3);
- const w=200,h=340;air.clearRect(0,0,w,h);for(let i=0;i<26;i++){const u=(t*.075+i/26)%1,a=Math.sin(Math.PI*Math.min(1,u*1.02))*(1-u*.45),x=78+Math.sin(u*6.5-t*.55)*13*u*1.6+Math.sin(u*15-t*.9+i*.1)*4*u+u*18,s=9+u*46;air.globalAlpha=Math.max(0,a);air.drawImage(puffT,x-s/2,h-8-u*(h-40)-s/2,s,s)}
- const z=240;snow.clearRect(0,0,z,z);snow.fillStyle='#e9eef6';for(const f of FL){const y=(f.y+t*f.v)%1,x=(f.x+Math.sin(t*.5+f.p)*.03+1)%1;snow.globalAlpha=.25+f.s*.25;snow.beginPath();snow.arc(x*z,y*z,f.s,0,7);snow.fill()}
- /* the glazing bars stay in front of the snow */
- snow.globalAlpha=1;for(const q of[.005,.248,.5,.752]){snow.clearRect(q*z-3,0,6,z);snow.clearRect(0,q*z-4,z,6)}}
+ const w=200,h=340;air.clearRect(0,0,w,h);for(let i=0;i<26;i++){const u=(t*.075+i/26)%1,a=Math.sin(Math.PI*Math.min(1,u*1.02))*(1-u*.45),x=78+Math.sin(u*6.5-t*.55)*13*u*1.6+Math.sin(u*15-t*.9+i*.1)*4*u+u*18,s=9+u*46;air.globalAlpha=Math.max(0,a);air.drawImage(puffT,x-s/2,h-8-u*(h-40)-s/2,s,s)}}
 
 /* ---------- Opening, closing, labels ---------- */
 const tags=$('tags'),panel=$('panel'),body=$('body'),ttl=$('ttl'),edit=$('edit');
@@ -208,7 +204,7 @@ stage.addEventListener('click',e=>{if(open)return shut();const r=stage.getBoundi
 /* ---------- Draws only while there is something to see, to spare the battery ---------- */
 {const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d'),d=x.createImageData(256,256);for(let i=0;i<d.data.length;i+=4){const v=Math.random()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=Math.random()*150}x.putImageData(d,0,0);$('film').style.setProperty('--grain',`url(${c.toDataURL()}) 0 0/170px`)}
 let last=0,clockT=0,awake=performance.now();addEventListener('pointerdown',()=>awake=performance.now(),true);document.addEventListener('visibilitychange',()=>{if(!document.hidden){awake=performance.now();time()}});
-/* the fire, smoke and snow move for 45 seconds after a touch, then rest */
+/* the fire and smoke move for 45 seconds after a touch, then rest */
 function frame(t){requestAnimationFrame(frame);if(document.hidden)return;if(t-clockT>20000){clockT=t;time()}if(still||open&&open!=='hearth'&&t-awake>1400||t-awake>45000||t-last<33)return;last=t;draw(t/1000);if(Math.floor(t/90)%2)$('film').style.setProperty('--gx',Math.random()*120-60+'px'),$('film').style.setProperty('--gy',Math.random()*120-60+'px')}
 document.fonts?.load("20px 'IM Fell English'").then(()=>time()).catch(()=>{});new ResizeObserver(size).observe(stage);size();time();
 const home=$('home');home.decode().catch(()=>{}).then(()=>{$('wait').classList.add('off');requestAnimationFrame(frame);hint(4200);window.room={show,shut,hint};
